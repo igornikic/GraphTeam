@@ -1,7 +1,7 @@
 Full Backend setup
 cd backend
 python -m venv venv
-# Windows: venv\Scripts\activate | Linux: source venv/bin/activate
+Windows: venv\Scripts\activate | Linux: source venv/bin/activate
 pip install -r requirements.txt
 python db/seeder.py
 uvicorn main:app --reload
